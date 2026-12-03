@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.yautinbrot_ship_it.twa",
+        "sha256_cert_fingerprints": ["97:1C:0B:AA:3F:2D:00:EC:CE:D9:4B:3A:F2:50:BA:31:7E:00:D8:9F:76:65:47:24:F7:F8:BA:A7:99:83:CE:F5"]
+      }
+    }]
